@@ -177,7 +177,7 @@ On smaller mobile screens, the same pages remain available, but the layout stack
 
 ## 10. Registering An Account
 
-![Login and registration screen](../functional-desktop-check.png)
+![Login and registration screen](../prototype-screenshots/main-website-desktop.png)
 
 1. Open `auth.php`.
 2. Select Register.
@@ -219,7 +219,7 @@ If a suspended account tries to login, the system shows a message telling the us
 
 ### 12.1 Browse Clothing Listings
 
-![Marketplace browsing screen](../functional-market-desktop-check.png)
+![Marketplace browsing screen](../prototype-screenshots/main-website-desktop.png)
 
 1. Open `index.php`.
 2. Go to Browse.
@@ -313,9 +313,9 @@ If the seller does not upload an image, the system uses a category placeholder i
 
 The interface adapts for smaller phone screens so users can still login, browse, and use forms without a desktop computer.
 
-![Mobile login screen](../functional-mobile-check.png)
+![Mobile login screen](../prototype-screenshots/main-website-smartphone.png)
 
-![Mobile marketplace screen](../functional-market-mobile-check.png)
+![Mobile marketplace screen](../prototype-screenshots/main-website-smartphone.png)
 
 ## 14. Profile Guide
 
@@ -423,10 +423,10 @@ The screenshots in this manual support the operational guide by showing the main
 
 | Screenshot | File used | Related manual section |
 |---|---|---|
-| Login and registration screen | `functional-desktop-check.png` | Registering, login, and logout |
-| Marketplace browsing screen | `functional-market-desktop-check.png` | Buyer browsing, filtering, viewing, reporting |
-| Mobile login screen | `functional-mobile-check.png` | Mobile access and authentication |
-| Mobile marketplace screen | `functional-market-mobile-check.png` | Mobile browsing |
+| Login and registration screen | `prototype-screenshots/main-website-desktop.png` | Registering, login, and logout |
+| Marketplace browsing screen | `prototype-screenshots/main-website-desktop.png` | Buyer browsing, filtering, viewing, reporting |
+| Mobile login screen | `prototype-screenshots/main-website-smartphone.png` | Mobile access and authentication |
+| Mobile marketplace screen | `prototype-screenshots/main-website-smartphone.png` | Mobile browsing |
 | Admin dashboard screen | `prototype-screenshots/admin-website-desktop.png` | Admin moderation walkthrough |
 
 ## 17. Basic Safety Guidance

@@ -145,19 +145,19 @@ All seeded demo accounts use the password `password`.
 
 ### Marketplace Desktop
 
-![Marketplace desktop](../functional-market-desktop-check.png)
+![Marketplace desktop](../prototype-screenshots/main-website-desktop.png)
 
 ### Marketplace Mobile
 
-![Marketplace mobile](../functional-market-mobile-check.png)
+![Marketplace mobile](../prototype-screenshots/main-website-smartphone.png)
 
 ### Functional Desktop Check
 
-![Functional desktop](../functional-desktop-check.png)
+![Functional desktop](../prototype-screenshots/main-website-desktop.png)
 
 ### Functional Mobile Check
 
-![Functional mobile](../functional-mobile-check.png)
+![Functional mobile](../prototype-screenshots/main-website-smartphone.png)
 
 ### Prototype Screenshots
 
@@ -511,12 +511,12 @@ Testing was completed on 04 June 2026. The testing evidence is recorded in `docs
 
 Screenshot evidence is available in:
 
-- `functional-market-desktop-check.png`
-- `functional-market-mobile-check.png`
-- `functional-desktop-check.png`
-- `functional-mobile-check.png`
-- `frontend-modern-check.png`
-- `frontend-modern-mobile-check.png`
+- `prototype-screenshots/main-website-desktop.png`
+- `prototype-screenshots/main-website-tablet.png`
+- `prototype-screenshots/main-website-smartphone.png`
+- `prototype-screenshots/admin-website-desktop.png`
+- `prototype-screenshots/admin-website-tablet.png`
+- `prototype-screenshots/admin-website-smartphone.png`
 
 ## 16. Known Limitations
 
@@ -555,4 +555,3 @@ Screenshot evidence is available in:
 | Uploaded images do not appear | Confirm `storage/uploads/listings/` exists and is writable. |
 | New listing does not show in browse | Approve the listing from the admin dashboard first. |
 | Static preview does not save data | Use `index.php` with MySQL for persisted data. |
-

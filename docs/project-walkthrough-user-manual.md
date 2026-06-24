@@ -154,7 +154,7 @@ Login as `buyer@localmarket.test` with password `password`.
 
 ### 10.1 Browse Listings
 
-![Marketplace browsing screen](../functional-market-desktop-check.png)
+![Marketplace browsing screen](../prototype-screenshots/main-website-desktop.png)
 
 1. Open `index.php`.
 2. Select Browse.
@@ -309,10 +309,10 @@ Use these files when showing evidence of responsive and functional testing.
 
 | Screenshot | File |
 |---|---|
-| Functional desktop check | `functional-desktop-check.png` |
-| Functional mobile check | `functional-mobile-check.png` |
-| Marketplace desktop check | `functional-market-desktop-check.png` |
-| Marketplace mobile check | `functional-market-mobile-check.png` |
+| Main website desktop check | `prototype-screenshots/main-website-desktop.png` |
+| Main website tablet check | `prototype-screenshots/main-website-tablet.png` |
+| Main website mobile check | `prototype-screenshots/main-website-smartphone.png` |
+| Admin dashboard desktop check | `prototype-screenshots/admin-website-desktop.png` |
 | Main website desktop prototype | `prototype-screenshots/main-website-desktop.png` |
 | Main website tablet prototype | `prototype-screenshots/main-website-tablet.png` |
 | Main website smartphone prototype | `prototype-screenshots/main-website-smartphone.png` |

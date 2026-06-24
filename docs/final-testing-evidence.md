@@ -13,4 +13,4 @@ Testing date: 04 June 2026
 | 5 | Browse | Opened the marketplace and viewed available clothing items. | Approved listings display correctly with item details and images. | Marketplace browsing displayed approved clothing listings correctly. | Pass |
 | 6 | Report | Submitted a report for a listing. | Report is saved for admin review. | Report was recorded and available for moderation. | Pass |
 | 7 | Contact seller | Sent a contact request from a listing detail view. | Contact request is saved with buyer details and message. | Contact request was submitted successfully. | Pass |
-| 8 | Mobile display | Checked the site using a mobile-width display. | Layout adapts without broken content, overlap, or unusable controls. | Mobile layout displayed correctly; evidence captured in `functional-market-mobile-check.png` and `frontend-modern-mobile-check.png`. | Pass |
+| 8 | Mobile display | Checked the site using a mobile-width display. | Layout adapts without broken content, overlap, or unusable controls. | Mobile layout displayed correctly; evidence captured in `prototype-screenshots/main-website-smartphone.png`. | Pass |
