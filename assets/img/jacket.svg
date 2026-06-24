@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Jacket">
+  <rect width="640" height="480" fill="#f1f4f6"/>
+  <path d="M238 150c18-24 146-24 164 0l58 52-38 60-28-22 12 160H234l12-160-28 22-38-60z" fill="#11365e"/>
+  <path d="M286 142c8 28 60 28 68 0" fill="#f7f8f9"/>
+  <path d="M320 172v214" stroke="#e0b45f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M264 266h44M332 266h44" stroke="#d9e2e0" stroke-width="10" stroke-linecap="round"/>
+  <path d="M246 390h148" stroke="#08243d" stroke-width="18" stroke-linecap="round"/>
+</svg>

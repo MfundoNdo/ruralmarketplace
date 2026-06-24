@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="840" viewBox="0 0 1240 840">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <text x="40" y="52" fill="#172554" font-family="Arial, sans-serif" font-size="30" font-weight="700">Enhanced Entity Relationship Diagram</text>
+  <text x="40" y="82" fill="#475569" font-family="Arial, sans-serif" font-size="15">Database design from schema.sql</text><rect x="60" y="130" width="230" height="150" rx="10" fill="#ede9fe" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="175" y="158" text-anchor="middle" fill="#172554" font-family="Arial, sans-serif" font-size="17" font-weight="700">ROLES</text>
+    <line x1="60" y1="172" x2="290" y2="172" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="78" y="198" fill="#475569" font-family="Arial, sans-serif" font-size="13">id PK</text>
+<text x="78" y="223" fill="#475569" font-family="Arial, sans-serif" font-size="13">name UK</text>
+<text x="78" y="248" fill="#475569" font-family="Arial, sans-serif" font-size="13">description</text><rect x="360" y="115" width="230" height="225" rx="10" fill="#cffafe" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="475" y="143" text-anchor="middle" fill="#172554" font-family="Arial, sans-serif" font-size="17" font-weight="700">USERS</text>
+    <line x1="360" y1="157" x2="590" y2="157" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="378" y="183" fill="#475569" font-family="Arial, sans-serif" font-size="13">id PK</text>
+<text x="378" y="208" fill="#475569" font-family="Arial, sans-serif" font-size="13">role_id FK</text>
+<text x="378" y="233" fill="#475569" font-family="Arial, sans-serif" font-size="13">full_name</text>
+<text x="378" y="258" fill="#475569" font-family="Arial, sans-serif" font-size="13">email UK</text>
+<text x="378" y="283" fill="#475569" font-family="Arial, sans-serif" font-size="13">role</text>
+<text x="378" y="308" fill="#475569" font-family="Arial, sans-serif" font-size="13">status</text><rect x="720" y="130" width="230" height="150" rx="10" fill="#dcfce7" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="835" y="158" text-anchor="middle" fill="#172554" font-family="Arial, sans-serif" font-size="17" font-weight="700">CATEGORIES</text>
+    <line x1="720" y1="172" x2="950" y2="172" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="738" y="198" fill="#475569" font-family="Arial, sans-serif" font-size="13">id PK</text>
+<text x="738" y="223" fill="#475569" font-family="Arial, sans-serif" font-size="13">name UK</text>
+<text x="738" y="248" fill="#475569" font-family="Arial, sans-serif" font-size="13">is_active</text><rect x="360" y="350" width="230" height="225" rx="10" fill="#fef3c7" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="475" y="378" text-anchor="middle" fill="#172554" font-family="Arial, sans-serif" font-size="17" font-weight="700">LISTINGS</text>
+    <line x1="360" y1="392" x2="590" y2="392" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="378" y="418" fill="#475569" font-family="Arial, sans-serif" font-size="13">id PK</text>
+<text x="378" y="443" fill="#475569" font-family="Arial, sans-serif" font-size="13">user_id FK</text>
+<text x="378" y="468" fill="#475569" font-family="Arial, sans-serif" font-size="13">category_id FK</text>
+<text x="378" y="493" fill="#475569" font-family="Arial, sans-serif" font-size="13">name</text>
+<text x="378" y="518" fill="#475569" font-family="Arial, sans-serif" font-size="13">price</text>
+<text x="378" y="543" fill="#475569" font-family="Arial, sans-serif" font-size="13">status</text><rect x="70" y="585" width="230" height="175" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="185" y="613" text-anchor="middle" fill="#172554" font-family="Arial, sans-serif" font-size="17" font-weight="700">LISTING_IMAGES</text>
+    <line x1="70" y1="627" x2="300" y2="627" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="88" y="653" fill="#475569" font-family="Arial, sans-serif" font-size="13">id PK</text>
+<text x="88" y="678" fill="#475569" font-family="Arial, sans-serif" font-size="13">listing_id FK</text>
+<text x="88" y="703" fill="#475569" font-family="Arial, sans-serif" font-size="13">image_path</text>
+<text x="88" y="728" fill="#475569" font-family="Arial, sans-serif" font-size="13">is_primary</text><rect x="360" y="585" width="230" height="175" rx="10" fill="#ffe4e6" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="475" y="613" text-anchor="middle" fill="#172554" font-family="Arial, sans-serif" font-size="17" font-weight="700">REPORTS</text>
+    <line x1="360" y1="627" x2="590" y2="627" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="378" y="653" fill="#475569" font-family="Arial, sans-serif" font-size="13">id PK</text>
+<text x="378" y="678" fill="#475569" font-family="Arial, sans-serif" font-size="13">listing_id FK</text>
+<text x="378" y="703" fill="#475569" font-family="Arial, sans-serif" font-size="13">reported_by_user_id FK</text>
+<text x="378" y="728" fill="#475569" font-family="Arial, sans-serif" font-size="13">status</text><rect x="690" y="585" width="230" height="200" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="805" y="613" text-anchor="middle" fill="#172554" font-family="Arial, sans-serif" font-size="17" font-weight="700">CONTACT_REQUESTS</text>
+    <line x1="690" y1="627" x2="920" y2="627" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="708" y="653" fill="#475569" font-family="Arial, sans-serif" font-size="13">id PK</text>
+<text x="708" y="678" fill="#475569" font-family="Arial, sans-serif" font-size="13">listing_id FK</text>
+<text x="708" y="703" fill="#475569" font-family="Arial, sans-serif" font-size="13">buyer_user_id FK</text>
+<text x="708" y="728" fill="#475569" font-family="Arial, sans-serif" font-size="13">message</text>
+<text x="708" y="753" fill="#475569" font-family="Arial, sans-serif" font-size="13">status</text><rect x="980" y="350" width="230" height="200" rx="10" fill="#eef6ff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="1095" y="378" text-anchor="middle" fill="#172554" font-family="Arial, sans-serif" font-size="17" font-weight="700">ADMIN_ACTIONS</text>
+    <line x1="980" y1="392" x2="1210" y2="392" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="998" y="418" fill="#475569" font-family="Arial, sans-serif" font-size="13">id PK</text>
+<text x="998" y="443" fill="#475569" font-family="Arial, sans-serif" font-size="13">admin_user_id FK</text>
+<text x="998" y="468" fill="#475569" font-family="Arial, sans-serif" font-size="13">listing_id FK</text>
+<text x="998" y="493" fill="#475569" font-family="Arial, sans-serif" font-size="13">report_id FK</text>
+<text x="998" y="518" fill="#475569" font-family="Arial, sans-serif" font-size="13">action_type</text><path d="M290,210 L360,210" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="284.6" y="186" width="80.8" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="325" y="201" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">1 to many</text><path d="M590,210 L720,210" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="632.6" y="186" width="44.8" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="655" y="201" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">uses</text><path d="M475,270 L475,350" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="441.8" y="286" width="66.4" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="475" y="301" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">creates</text><path d="M835,270 L590,410" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="682.9" y="316" width="59.2" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="712.5" y="331" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">groups</text><path d="M360,460 L300,635" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="286" y="523.5" width="88" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="330" y="538.5" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">has images</text><path d="M475,510 L475,585" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="438.2" y="523.5" width="73.6" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="475" y="538.5" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">reported</text><path d="M590,470 L690,645" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="599.6" y="533.5" width="80.8" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="640" y="548.5" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">contacted</text><path d="M590,430 L980,430" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="744.6" y="406" width="80.8" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="785" y="421" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">moderated</text><path d="M590,685 L980,500" fill="none" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <rect x="748.2" y="568.5" width="73.6" height="22" rx="11" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="785" y="583.5" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">resolved</text>
+</svg>

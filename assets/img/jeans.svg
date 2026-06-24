@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Jeans">
+  <rect width="640" height="480" fill="#eef3f7"/>
+  <path d="M220 104h200l-10 276h-74l-16-150-16 150h-74z" fill="#174f78"/>
+  <rect x="220" y="104" width="200" height="44" rx="8" fill="#123d5d"/>
+  <path d="M274 164c14 18 28 27 46 27s32-9 46-27" fill="none" stroke="#d8e0df" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="320" cy="126" r="8" fill="#e0b45f"/>
+</svg>

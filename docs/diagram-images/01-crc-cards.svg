@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="900" viewBox="0 0 1180 900">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <text x="40" y="52" fill="#172554" font-family="Arial, sans-serif" font-size="30" font-weight="700">CRC Cards</text>
+  <text x="40" y="82" fill="#475569" font-family="Arial, sans-serif" font-size="15">Main classes for the Local Casual Market project</text><rect x="40" y="120" width="340" height="210" rx="10" fill="#f0f9ff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="56" y="148" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">User</text>
+  <line x1="40" y1="162" x2="380" y2="162" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="56" y="186" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="58" y="208" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Stores account and role details</text>
+<text x="58" y="225" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Registers, logs in, and uses sessions</text>
+  <text x="56" y="284" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="58" y="306" fill="#475569" font-family="Arial, sans-serif" font-size="12">Role, Listing, Report,</text>
+<text x="58" y="322" fill="#475569" font-family="Arial, sans-serif" font-size="12">ContactRequest</text><rect x="420" y="120" width="340" height="210" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="436" y="148" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">Listing</text>
+  <line x1="420" y1="162" x2="760" y2="162" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="436" y="186" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="438" y="208" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Stores clothing item details</text>
+<text x="438" y="225" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Moves from pending to approved or</text>
+<text x="438" y="242" fill="#475569" font-family="Arial, sans-serif" font-size="12">  removed</text>
+  <text x="436" y="284" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="438" y="306" fill="#475569" font-family="Arial, sans-serif" font-size="12">User, Category, ListingImage,</text>
+<text x="438" y="322" fill="#475569" font-family="Arial, sans-serif" font-size="12">AdminAction</text><rect x="800" y="120" width="340" height="210" rx="10" fill="#f0f9ff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="816" y="148" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">Category</text>
+  <line x1="800" y1="162" x2="1140" y2="162" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="816" y="186" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="818" y="208" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Groups clothing types</text>
+<text x="818" y="225" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Supports browsing and filtering</text>
+  <text x="816" y="284" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="818" y="306" fill="#475569" font-family="Arial, sans-serif" font-size="12">Listing, MarketplacePage</text><rect x="40" y="370" width="340" height="210" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="56" y="398" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">Report</text>
+  <line x1="40" y1="412" x2="380" y2="412" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="56" y="436" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="58" y="458" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Stores buyer safety reports</text>
+<text x="58" y="475" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Tracks review and action status</text>
+  <text x="56" y="534" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="58" y="556" fill="#475569" font-family="Arial, sans-serif" font-size="12">Listing, User, AdminDashboard</text><rect x="420" y="370" width="340" height="210" rx="10" fill="#f0f9ff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="436" y="398" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">ContactRequest</text>
+  <line x1="420" y1="412" x2="760" y2="412" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="436" y="436" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="438" y="458" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Stores buyer contact message</text>
+<text x="438" y="475" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Connects buyer interest to a listing</text>
+  <text x="436" y="534" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="438" y="556" fill="#475569" font-family="Arial, sans-serif" font-size="12">Buyer, Listing, Seller</text><rect x="800" y="370" width="340" height="210" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="816" y="398" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">AdminAction</text>
+  <line x1="800" y1="412" x2="1140" y2="412" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="816" y="436" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="818" y="458" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Records moderation decisions</text>
+<text x="818" y="475" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Keeps an audit trail</text>
+  <text x="816" y="534" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="818" y="556" fill="#475569" font-family="Arial, sans-serif" font-size="12">Admin, User, Listing, Report</text><rect x="40" y="620" width="340" height="210" rx="10" fill="#f0f9ff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="56" y="648" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">MarketplacePage</text>
+  <line x1="40" y1="662" x2="380" y2="662" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="56" y="686" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="58" y="708" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Shows approved listings</text>
+<text x="58" y="725" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Handles search, filter, view, report,</text>
+<text x="58" y="742" fill="#475569" font-family="Arial, sans-serif" font-size="12">  contact</text>
+  <text x="56" y="784" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="58" y="806" fill="#475569" font-family="Arial, sans-serif" font-size="12">Buyer, Seller, Listing</text><rect x="420" y="620" width="340" height="210" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="436" y="648" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">AdminDashboard</text>
+  <line x1="420" y1="662" x2="760" y2="662" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="436" y="686" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="438" y="708" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Authorizes admin role</text>
+<text x="438" y="725" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Approves, removes, and reviews reports</text>
+  <text x="436" y="784" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="438" y="806" fill="#475569" font-family="Arial, sans-serif" font-size="12">Admin, Listing, Report,</text>
+<text x="438" y="822" fill="#475569" font-family="Arial, sans-serif" font-size="12">AdminAction</text><rect x="800" y="620" width="340" height="210" rx="10" fill="#f0f9ff" stroke="#1d4ed8" stroke-width="2" filter="url(#shadow)"/>
+  <text x="816" y="648" fill="#172554" font-family="Arial, sans-serif" font-size="18" font-weight="700">AuthController</text>
+  <line x1="800" y1="662" x2="1140" y2="662" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="816" y="686" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Responsibilities</text>
+  <text x="818" y="708" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Validates registration and login</text>
+<text x="818" y="725" fill="#475569" font-family="Arial, sans-serif" font-size="12">• Starts and ends sessions</text>
+  <text x="816" y="784" fill="#172554" font-family="Arial, sans-serif" font-size="13" font-weight="700">Collaborators</text>
+  <text x="818" y="806" fill="#475569" font-family="Arial, sans-serif" font-size="12">User, Session, Database</text>
+</svg>

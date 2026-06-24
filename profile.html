@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile | Local Casual Market</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html#home">Local Casual Market</a>
+    <nav class="nav tabs" aria-label="Main navigation">
+      <a class="nav-link" href="index.html#browse">Browse</a>
+      <a class="nav-link" href="index.html#sell">Sell</a>
+      <a class="nav-link active" href="profile.html" data-auth-logged-in hidden>Profile</a>
+      <a class="nav-link" href="auth.html" data-auth-logged-out>Login</a>
+      <a class="nav-link" href="auth.html" data-auth-logout hidden>Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section profile-section">
+      <div class="profile-summary">
+        <p class="eyebrow">Your account</p>
+        <h1 data-profile-name>Profile</h1>
+        <p class="lede">Manage the contact details and account type used in this static preview.</p>
+        <div class="profile-details">
+          <div><span>Email</span><strong data-profile-email>Not logged in</strong></div>
+          <div><span>Phone</span><strong data-profile-phone>-</strong></div>
+          <div><span>Account type</span><strong data-profile-role>-</strong></div>
+          <div><span>Status</span><strong>Active</strong></div>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="index.html#browse">Back to marketplace</a>
+          <a class="button" href="auth.html" data-auth-logout>Logout</a>
+        </div>
+      </div>
+
+      <form class="form-panel profile-form" data-static-profile>
+        <h2>Profile details</h2>
+        <p class="message" data-profile-message hidden>Profile updated.</p>
+        <label>Full name
+          <input name="full_name" required maxlength="100" autocomplete="name">
+        </label>
+        <label>Phone number
+          <input name="phone" required maxlength="30" autocomplete="tel">
+        </label>
+        <label>Email
+          <input name="email" type="email" required maxlength="120" autocomplete="email">
+        </label>
+        <label>Location
+          <input name="location" maxlength="80" autocomplete="address-level2" placeholder="Midrand">
+        </label>
+        <label>Account type
+          <select name="role" required>
+            <option value="buyer">Buyer</option>
+            <option value="seller">Seller</option>
+          </select>
+        </label>
+        <button class="button primary" type="submit">Save profile</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Local Casual Market</span>
+    <span>Static profile preview</span>
+  </footer>
+  <script src="assets/static-auth.js"></script>
+</body>
+</html>

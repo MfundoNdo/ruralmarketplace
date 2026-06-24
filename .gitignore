@@ -1,0 +1,9 @@
+db-config.php
+storage/
+.codex-tmp/
+*.log
+php-*.out.log
+php-*.err.log
+codex-render-temp/
+docs/render-temp/
+docs/*-rendered/

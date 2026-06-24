@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard | Local Casual Market</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html">Local Casual Market</a>
+    <nav class="nav" aria-label="Admin navigation">
+      <a class="nav-link" href="../index.html">Marketplace</a>
+      <a class="nav-link" href="#login">Admin login</a>
+      <a class="nav-link" href="#dashboard">Dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section admin-login" id="login">
+      <div class="sell-copy">
+        <p class="eyebrow">Admin access</p>
+        <h1>Admin Login</h1>
+        <p class="lede">Use the seeded admin account to manage products, users, roles, and clothing categories.</p>
+        <div class="auth-benefits">
+          <span>Email: admin@localmarket.test</span>
+          <span>Password: password</span>
+          <span>Role: administrator</span>
+        </div>
+      </div>
+      <form class="form-panel admin-login-form" action="#dashboard">
+        <label>Email <input type="email" value="admin@localmarket.test" aria-label="Admin email"></label>
+        <label>Password <input type="password" value="password" aria-label="Admin password"></label>
+        <button class="button primary" type="submit">Open dashboard</button>
+        <p class="auth-hint">Static preview only. Use the PHP server for live moderation actions.</p>
+      </form>
+    </section>
+
+    <section class="section admin-section" id="dashboard">
+      <div class="admin-hero">
+        <div>
+          <p class="eyebrow">Admin console</p>
+          <h1>Admin Dashboard</h1>
+          <p class="body-copy">Approve products, review reports, manage accounts, assign roles, and keep categories tidy.</p>
+        </div>
+        <div class="stats-grid admin-stats" aria-label="Admin summary">
+          <div class="stat-card"><span>7</span><p>Products</p></div>
+          <div class="stat-card"><span>1</span><p>Pending</p></div>
+          <div class="stat-card"><span>1</span><p>Reports</p></div>
+          <div class="stat-card"><span>3</span><p>Active users</p></div>
+          <div class="stat-card"><span>0</span><p>Suspended</p></div>
+          <div class="stat-card"><span>6</span><p>Categories</p></div>
+        </div>
+      </div>
+
+      <nav class="admin-tabs" aria-label="Admin pages">
+        <a class="active" href="#dashboard">Dashboard</a>
+        <a href="#products">Manage products</a>
+        <a href="#users">Manage users</a>
+        <a href="#roles">Manage roles</a>
+        <a href="#categories">Categories</a>
+      </nav>
+
+      <div class="admin-grid moderation-grid">
+        <div class="admin-main">
+          <div class="admin-block">
+            <h3 class="subhead">Needs attention</h3>
+            <div class="admin-list">
+              <a class="admin-task" href="#products"><strong>1</strong><span>Pending product approval</span></a>
+              <a class="admin-task" href="#products"><strong>1</strong><span>Open buyer report</span></a>
+              <a class="admin-task" href="#users"><strong>0</strong><span>Suspended user accounts</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="admin-side">
+          <div class="admin-block">
+            <h3 class="subhead">Recent admin actions</h3>
+            <div class="admin-list action-log">
+              <div class="action-log-row">
+                <strong>Approved listing</strong>
+                <div class="contact">Seed listing approved for demo marketplace.</div>
+                <div class="contact">By Admin User | 25 Apr 2026, 09:00</div>
+              </div>
+              <div class="action-log-row">
+                <strong>Reviewed report</strong>
+                <div class="contact">Buyer report queued for admin review.</div>
+                <div class="contact">By Admin User | 25 Apr 2026, 09:10</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admin-section" id="products">
+      <h2>Manage products</h2>
+      <div class="admin-block">
+        <h3 class="subhead">Pending listings</h3>
+        <div class="admin-list">
+          <div class="admin-row">
+            <div class="admin-thumb"><img src="../assets/img/jacket.svg" alt="Brown casual jacket"></div>
+            <div class="admin-details">
+              <strong>Brown casual jacket</strong>
+              <div class="contact">Jackets | Medium | R130 | Alexandra</div>
+              <div class="contact">Contact: 079 800 1000</div>
+            </div>
+            <div class="admin-actions">
+              <button class="button small approve" type="button">Approve</button>
+              <button class="button small remove" type="button">Remove</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="admin-block">
+        <h3 class="subhead">Reported listings</h3>
+        <div class="admin-list">
+          <div class="admin-row">
+            <div class="admin-thumb"><img src="../assets/img/whitesneakers.jpg" alt="White casual sneakers"></div>
+            <div class="admin-details">
+              <strong>White casual sneakers</strong>
+              <div class="contact">Buyer reported this listing for admin review.</div>
+              <div class="contact">Sneakers | R180 | Midrand</div>
+            </div>
+            <div class="admin-actions">
+              <button class="button small" type="button">Mark reviewed</button>
+              <button class="button small remove" type="button">Remove listing</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admin-section" id="users">
+      <h2>Manage users</h2>
+      <div class="admin-list">
+        <div class="user-row moderation-row">
+          <div class="admin-details">
+            <strong>Admin User</strong>
+            <div class="contact">Admin | admin@localmarket.test | Joined 25 Apr 2026, 09:00</div>
+            <div class="contact">071 000 0000 | 0 listings</div>
+          </div>
+          <span class="status-pill active">Active</span>
+          <span class="protected-note">Protected</span>
+        </div>
+        <div class="user-row moderation-row">
+          <div class="admin-details">
+            <strong>Seller Account</strong>
+            <div class="contact">Seller | seller@localmarket.test | Joined 25 Apr 2026, 09:05</div>
+            <div class="contact">072 000 0000 | 7 listings</div>
+          </div>
+          <span class="status-pill active">Active</span>
+          <button class="button small remove" type="button">Suspend</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admin-section" id="roles">
+      <h2>Manage roles</h2>
+      <div class="admin-grid moderation-grid">
+        <div class="admin-main">
+          <div class="admin-list">
+            <form class="role-row">
+              <div class="admin-details">
+                <strong>Seller Account</strong>
+                <div class="contact">seller@localmarket.test | Active</div>
+              </div>
+              <label class="role-select">Role
+                <select>
+                  <option>Buyer</option>
+                  <option selected>Seller</option>
+                  <option>Admin</option>
+                </select>
+              </label>
+              <button class="button small primary" type="button">Update</button>
+            </form>
+          </div>
+        </div>
+        <div class="admin-side">
+          <div class="permission-list">
+            <div class="role-card"><strong>Admin</strong><span>1 user</span></div>
+            <div class="role-card"><strong>Seller</strong><span>1 user</span></div>
+            <div class="role-card"><strong>Buyer</strong><span>1 user</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section admin-section" id="categories">
+      <h2>Categories</h2>
+      <form class="form-panel category-form">
+        <label>Category name <input value="School uniforms" aria-label="Category name"></label>
+        <label>Description <input value="Affordable school shirts, trousers, jerseys, and shoes." aria-label="Category description"></label>
+        <button class="button primary" type="button">Save category</button>
+      </form>
+      <div class="admin-list category-admin-list">
+        <div class="admin-row category-admin-row">
+          <div class="admin-details">
+            <strong>Jackets</strong>
+            <div class="contact">Warm jackets, coats, and outerwear.</div>
+          </div>
+          <span class="status-pill active">Active</span>
+          <button class="button small remove" type="button">Hide</button>
+        </div>
+        <div class="admin-row category-admin-row">
+          <div class="admin-details">
+            <strong>Baby clothes</strong>
+            <div class="contact">Baby and toddler clothing.</div>
+          </div>
+          <span class="status-pill active">Active</span>
+          <button class="button small remove" type="button">Hide</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Local Casual Market</span>
+    <span>Static admin preview</span>
+  </footer>
+</body>
+</html>

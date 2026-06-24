@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Local Casual Market</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="static-auth-page">
+  <header class="topbar">
+    <a class="brand" href="index.html#home">Local Casual Market</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html#browse">Browse</a>
+      <a class="nav-link" href="index.html#sell">Sell</a>
+      <a class="nav-link" href="admin/">Admin</a>
+      <a class="nav-link" href="profile.html" data-auth-logged-in hidden>Profile</a>
+      <a class="nav-link" href="auth.html" data-auth-logged-out>Login</a>
+      <a class="nav-link" href="auth.html" data-auth-logout hidden>Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section auth-section">
+      <div class="auth-copy">
+        <p class="eyebrow">Account access</p>
+        <h1>Welcome back.</h1>
+        <p class="lede">This is a simple static login and register preview for the HTML version of Local Casual Market.</p>
+        <div class="auth-benefits">
+          <span>Post items for approval</span>
+          <span>Save your seller details</span>
+          <span>Use one account as buyer or seller</span>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <div class="auth-tabs" aria-label="Account form switcher">
+          <a class="active" href="#login">Login</a>
+          <a href="#register">Register</a>
+        </div>
+
+        <form id="login" class="form-panel auth-form" action="index.html#browse" data-static-login>
+          <label>Email <input name="email" type="email" required autocomplete="email" placeholder="seller@localmarket.test"></label>
+          <label>Password
+            <span class="password-field">
+              <input name="password" type="password" required autocomplete="current-password" placeholder="Password">
+              <button class="password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false">Show</button>
+            </span>
+          </label>
+          <button class="button primary" type="submit">Login</button>
+          <p class="auth-hint">Static preview only. Use auth.php for database-backed login.</p>
+        </form>
+
+        <form id="register" class="form-panel auth-form" action="index.html#sell" data-static-register>
+          <label>Full name <input name="full_name" required maxlength="100" autocomplete="name" placeholder="Your full name"></label>
+          <label>Phone number <input name="phone" required maxlength="30" autocomplete="tel" placeholder="071 000 0000"></label>
+          <label>Email <input name="email" type="email" required maxlength="120" autocomplete="email" placeholder="you@example.com"></label>
+          <label>Account type
+            <select name="role" required>
+              <option value="seller">Seller</option>
+              <option value="buyer">Buyer</option>
+            </select>
+          </label>
+          <div class="two-col">
+            <label>Password
+              <span class="password-field">
+                <input name="password" type="password" required minlength="12" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^a-zA-Z0-9\s]).{12,}" autocomplete="new-password" placeholder="Create a strong password" aria-describedby="password-requirements" title="Use at least 12 characters with uppercase and lowercase letters, a number, and a symbol.">
+                <button class="password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false">Show</button>
+              </span>
+            </label>
+            <label>Confirm password
+              <span class="password-field">
+                <input name="confirm_password" type="password" required minlength="12" autocomplete="new-password" placeholder="Repeat password">
+                <button class="password-toggle" type="button" data-password-toggle aria-label="Show password" aria-pressed="false">Show</button>
+              </span>
+            </label>
+          </div>
+          <p class="password-requirements" id="password-requirements">Use at least 12 characters, including uppercase and lowercase letters, a number, and a symbol.</p>
+          <button class="button primary" type="submit">Create account</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Local Casual Market</span>
+    <span>Static account page preview</span>
+  </footer>
+  <script src="assets/auth.js"></script>
+  <script src="assets/static-auth.js"></script>
+</body>
+</html>

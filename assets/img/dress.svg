@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Dress">
+  <rect width="640" height="480" fill="#f7f2f5"/>
+  <path d="M278 112h84l24 72 72 184H182l72-184z" fill="#a6463f"/>
+  <path d="M278 112l42 62 42-62z" fill="#f8d0c1"/>
+  <path d="M238 226h164" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M254 276h132" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+</svg>

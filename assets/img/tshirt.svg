@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="T-shirt">
+  <rect width="640" height="480" fill="#eef4f2"/>
+  <path d="M218 118h204l72 72-50 54-42-38v162H238V206l-42 38-50-54z" fill="#164f78"/>
+  <path d="M280 118h80l-40 54z" fill="#f8faf9"/>
+  <rect x="270" y="255" width="100" height="18" rx="9" fill="#e0b45f"/>
+  <rect x="286" y="297" width="68" height="18" rx="9" fill="#e0b45f"/>
+</svg>

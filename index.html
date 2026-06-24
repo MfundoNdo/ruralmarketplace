@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Local Casual Market</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">Local Casual Market</a>
+      <nav class="nav tabs" aria-label="Main navigation">
+        <a class="nav-link" href="#browse" data-tab-link="browse">Browse</a>
+        <a class="nav-link" href="#sell" data-tab-link="sell">Sell</a>
+        <a class="nav-link" href="profile.html" data-auth-logged-in hidden
+          >Profile</a
+        >
+        <a class="nav-link" href="auth.html" data-auth-logged-out>Login</a>
+        <a class="nav-link" href="auth.html" data-auth-logout hidden>Logout</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="section intro" data-tab-panel="home">
+        <div class="hero-copy">
+          <h1>Buy and sell casual wear near you.</h1>
+          <p class="lede">
+            Local Casual Market is a simple marketplace for everyday clothing
+            like t-shirts, jeans, sneakers, dresses, hoodies, and jackets.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#browse">Browse items</a>
+            <a class="button" href="#sell">Sell an item</a>
+          </div>
+        </div>
+
+        <article
+          class="featured-card"
+          aria-label="Featured casual clothing item"
+        >
+          <div class="featured-visual">
+            <img src="assets/img/hoodie.png" alt="Forest green hoodie" />
+          </div>
+          <div class="featured-body">
+            <p class="eyebrow compact">Featured item</p>
+            <h2>Forest green hoodie</h2>
+            <p class="muted-line">Hoodies | Large | Good</p>
+            <p class="featured-price">R150</p>
+            <p class="location-line">Soweto</p>
+            <a class="button full-width" href="#item-4">View item</a>
+          </div>
+        </article>
+      </section>
+
+      <section
+        class="section category-section"
+        aria-labelledby="categoryTitle"
+        data-tab-panel="browse"
+      >
+        <h2 id="categoryTitle">Popular categories</h2>
+        <div class="category-grid">
+          <a class="category-card" href="#browse">T-Shirts</a>
+          <a class="category-card" href="#browse">Jeans</a>
+          <a class="category-card" href="#browse">Sneakers</a>
+          <a class="category-card" href="#browse">Dresses</a>
+          <a class="category-card" href="#browse">Hoodies</a>
+          <a class="category-card" href="#browse">Jackets</a>
+        </div>
+      </section>
+
+      <section id="browse" class="section" data-tab-panel="browse">
+        <div class="section-head">
+          <div>
+            <h2>Browse Casual Wear</h2>
+          </div>
+          <span class="count">6 items found</span>
+        </div>
+
+        <div class="listing-grid" aria-label="Casual clothing listings">
+          <article class="item-card">
+            <div class="item-thumb">
+              <img
+                src="assets/img/blacktshirt.jpg"
+                alt="Black cotton t-shirt"
+              />
+            </div>
+            <div class="item-body">
+              <div class="item-title">
+                <span>Black cotton t-shirt</span><span class="price">R65</span>
+              </div>
+              <div class="meta">
+                <span class="tag">T-Shirts</span><span class="tag">Medium</span
+                ><span class="tag">Good</span><span class="tag">Tembisa</span>
+              </div>
+              <div class="contact">Seller: N. Mokoena | 071 234 1000</div>
+              <div class="card-actions">
+                <a class="button small primary" href="#item-1">View</a
+                ><a class="button small" href="#browse">Report</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card">
+            <div class="item-thumb">
+              <img src="assets/img/bluejeans.jpg" alt="Blue straight jeans" />
+            </div>
+            <div class="item-body">
+              <div class="item-title">
+                <span>Blue straight jeans</span><span class="price">R120</span>
+              </div>
+              <div class="meta">
+                <span class="tag">Jeans</span><span class="tag">32</span
+                ><span class="tag">Good</span
+                ><span class="tag">Rabie Ridge</span>
+              </div>
+              <div class="contact">Seller: A. Ndlovu | 078 415 1111</div>
+              <div class="card-actions">
+                <a class="button small primary" href="#item-2">View</a
+                ><a class="button small" href="#browse">Report</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card">
+            <div class="item-thumb">
+              <img
+                src="assets/img/whitesneakers.jpg"
+                alt="White casual sneakers"
+              />
+            </div>
+            <div class="item-body">
+              <div class="item-title">
+                <span>White casual sneakers</span
+                ><span class="price">R180</span>
+              </div>
+              <div class="meta">
+                <span class="tag">Sneakers</span><span class="tag">Size 7</span
+                ><span class="tag">Used</span><span class="tag">Midrand</span>
+              </div>
+              <div class="contact">Seller: K. Dlamini | 072 444 8181</div>
+              <div class="card-actions">
+                <a class="button small primary" href="#item-3">View</a
+                ><a class="button small" href="#browse">Report</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card">
+            <div class="item-thumb">
+              <img src="assets/img/hoodie.png" alt="Forest green hoodie" />
+            </div>
+            <div class="item-body">
+              <div class="item-title">
+                <span>Forest green hoodie</span><span class="price">R150</span>
+              </div>
+              <div class="meta">
+                <span class="tag">Hoodies</span><span class="tag">Large</span
+                ><span class="tag">Good</span><span class="tag">Soweto</span>
+              </div>
+              <div class="contact">Seller: T. Khumalo | 063 987 6543</div>
+              <div class="card-actions">
+                <a class="button small primary" href="#item-4">View</a
+                ><a class="button small" href="#browse">Report</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card">
+            <div class="item-thumb">
+              <img src="assets/img/maroondress.png" alt="Maroon casual dress" />
+            </div>
+            <div class="item-body">
+              <div class="item-title">
+                <span>Maroon casual dress</span><span class="price">R190</span>
+              </div>
+              <div class="meta">
+                <span class="tag">Dresses</span><span class="tag">Medium</span
+                ><span class="tag">Like new</span
+                ><span class="tag">Randburg</span>
+              </div>
+              <div class="contact">Seller: L. Jacobs | 082 321 4321</div>
+              <div class="card-actions">
+                <a class="button small primary" href="#item-5">View</a
+                ><a class="button small" href="#browse">Report</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="item-card">
+            <div class="item-thumb">
+              <img src="assets/img/navybomber.png" alt="Navy bomber jacket" />
+            </div>
+            <div class="item-body">
+              <div class="item-title">
+                <span>Navy bomber jacket</span><span class="price">R250</span>
+              </div>
+              <div class="meta">
+                <span class="tag">Jackets</span><span class="tag">Large</span
+                ><span class="tag">Good</span><span class="tag">Centurion</span>
+              </div>
+              <div class="contact">Seller: S. Pillay | 083 654 7890</div>
+              <div class="card-actions">
+                <a class="button small primary" href="#item-6">View</a
+                ><a class="button small" href="#browse">Report</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="sell" class="section split" data-tab-panel="sell">
+        <div class="sell-copy">
+          <p class="eyebrow">Sell item</p>
+          <h2>Sell casual wear with confidence.</h2>
+          <p class="body-copy">
+            Fill in accurate details so nearby buyers can find your item and
+            make the right choice.
+          </p>
+        </div>
+        <form class="form-panel" action="#sell">
+          <label>
+            Item name
+            <input
+              name="name"
+              required
+              maxlength="60"
+              placeholder="e.g. Black hoodie"
+            />
+          </label>
+          <label>
+            Category
+            <select name="category" required>
+              <option value="">Choose category</option>
+              <option>T-Shirts</option>
+              <option>Jeans</option>
+              <option>Sneakers</option>
+              <option>Hoodies</option>
+              <option>Dresses</option>
+              <option>Jackets</option>
+            </select>
+          </label>
+          <div class="two-col">
+            <label>
+              Size
+              <input
+                name="size"
+                required
+                maxlength="20"
+                placeholder="e.g. M, 32, size 7"
+              />
+            </label>
+            <label>
+              Price (R)
+              <input
+                name="price"
+                required
+                type="number"
+                min="1"
+                max="5000"
+                placeholder="e.g. 150"
+              />
+            </label>
+          </div>
+          <label>
+            Location
+            <input
+              name="location"
+              required
+              maxlength="40"
+              placeholder="e.g. Tembisa"
+            />
+          </label>
+          <label>
+            Condition
+            <select name="condition" required>
+              <option value="">Select condition</option>
+              <option>Good</option>
+              <option>Like new</option>
+              <option>Used</option>
+            </select>
+          </label>
+          <label>
+            Contact
+            <input
+              name="contact"
+              required
+              maxlength="40"
+              placeholder="e.g. 071 000 0000"
+            />
+          </label>
+          <label>
+            Short description
+            <textarea
+              name="description"
+              required
+              maxlength="160"
+              placeholder="Mention colour, fit, condition, collection area, or anything the buyer should know."
+            ></textarea>
+          </label>
+          <button class="button primary submit-button" type="submit">
+            Submit for approval
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <section
+      id="item-1"
+      class="modal-view"
+      aria-label="Black cotton t-shirt details"
+    >
+      <div class="modal-panel dialog-card">
+        <a class="icon-button" href="#browse" aria-label="Close item details"
+          >x</a
+        >
+        <div class="modal-image">
+          <img src="assets/img/blacktshirt.jpg" alt="Black cotton t-shirt" />
+        </div>
+        <div>
+          <p class="eyebrow">T-Shirts</p>
+          <h3>Black cotton t-shirt</h3>
+          <p class="lede">
+            Plain black cotton t-shirt for everyday wear. Clean, comfortable,
+            and easy to collect near Tembisa Plaza.
+          </p>
+          <div class="meta">
+            <span class="tag">R65</span><span class="tag">Medium</span
+            ><span class="tag">Good</span><span class="tag">Tembisa</span>
+          </div>
+          <p class="contact">Seller: N. Mokoena</p>
+          <p class="contact">Contact: 071 234 1000</p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="item-2"
+      class="modal-view"
+      aria-label="Blue straight jeans details"
+    >
+      <div class="modal-panel dialog-card">
+        <a class="icon-button" href="#browse" aria-label="Close item details"
+          >x</a
+        >
+        <div class="modal-image">
+          <img src="assets/img/bluejeans.jpg" alt="Blue straight jeans" />
+        </div>
+        <div>
+          <p class="eyebrow">Jeans</p>
+          <h3>Blue straight jeans</h3>
+          <p class="lede">
+            Everyday blue jeans with a straight fit. No major fading and
+            suitable for casual outfits.
+          </p>
+          <div class="meta">
+            <span class="tag">R120</span><span class="tag">32</span
+            ><span class="tag">Good</span><span class="tag">Rabie Ridge</span>
+          </div>
+          <p class="contact">Seller: A. Ndlovu</p>
+          <p class="contact">Contact: 078 415 1111</p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="item-3"
+      class="modal-view"
+      aria-label="White casual sneakers details"
+    >
+      <div class="modal-panel dialog-card">
+        <a class="icon-button" href="#browse" aria-label="Close item details"
+          >x</a
+        >
+        <div class="modal-image">
+          <img src="assets/img/whitesneakers.jpg" alt="White casual sneakers" />
+        </div>
+        <div>
+          <p class="eyebrow">Sneakers</p>
+          <h3>White casual sneakers</h3>
+          <p class="lede">
+            White casual sneakers. Still comfortable and neat enough for daily
+            use.
+          </p>
+          <div class="meta">
+            <span class="tag">R180</span><span class="tag">Size 7</span
+            ><span class="tag">Used</span><span class="tag">Midrand</span>
+          </div>
+          <p class="contact">Seller: K. Dlamini</p>
+          <p class="contact">Contact: 072 444 8181</p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="item-4"
+      class="modal-view"
+      aria-label="Forest green hoodie details"
+    >
+      <div class="modal-panel dialog-card">
+        <a class="icon-button" href="#browse" aria-label="Close item details"
+          >x</a
+        >
+        <div class="modal-image">
+          <img src="assets/img/hoodie.png" alt="Forest green hoodie" />
+        </div>
+        <div>
+          <p class="eyebrow">Hoodies</p>
+          <h3>Forest green hoodie</h3>
+          <p class="lede">
+            Warm forest green hoodie for cold evenings. Pocket and drawstrings
+            are still in good condition.
+          </p>
+          <div class="meta">
+            <span class="tag">R150</span><span class="tag">Large</span
+            ><span class="tag">Good</span><span class="tag">Soweto</span>
+          </div>
+          <p class="contact">Seller: T. Khumalo</p>
+          <p class="contact">Contact: 063 987 6543</p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="item-5"
+      class="modal-view"
+      aria-label="Maroon casual dress details"
+    >
+      <div class="modal-panel dialog-card">
+        <a class="icon-button" href="#browse" aria-label="Close item details"
+          >x</a
+        >
+        <div class="modal-image">
+          <img src="assets/img/maroondress.png" alt="Maroon casual dress" />
+        </div>
+        <div>
+          <p class="eyebrow">Dresses</p>
+          <h3>Maroon casual dress</h3>
+          <p class="lede">
+            Neat maroon casual dress for everyday or church wear. Washed before
+            listing and ready for collection.
+          </p>
+          <div class="meta">
+            <span class="tag">R190</span><span class="tag">Medium</span
+            ><span class="tag">Like new</span><span class="tag">Randburg</span>
+          </div>
+          <p class="contact">Seller: L. Jacobs</p>
+          <p class="contact">Contact: 082 321 4321</p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="item-6"
+      class="modal-view"
+      aria-label="Navy bomber jacket details"
+    >
+      <div class="modal-panel dialog-card">
+        <a class="icon-button" href="#browse" aria-label="Close item details"
+          >x</a
+        >
+        <div class="modal-image">
+          <img src="assets/img/navybomber.png" alt="Navy bomber jacket" />
+        </div>
+        <div>
+          <p class="eyebrow">Jackets</p>
+          <h3>Navy bomber jacket</h3>
+          <p class="lede">
+            Simple navy bomber jacket for daily outfits. Good zip, clean cuffs,
+            and easy collection in Centurion.
+          </p>
+          <div class="meta">
+            <span class="tag">R250</span><span class="tag">Large</span
+            ><span class="tag">Good</span><span class="tag">Centurion</span>
+          </div>
+          <p class="contact">Seller: S. Pillay</p>
+          <p class="contact">Contact: 083 654 7890</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Local Casual Market</span>
+      <span>Simple HTML and CSS casual clothing website</span>
+    </footer>
+    <script src="assets/tabs.js"></script>
+    <script src="assets/static-auth.js"></script>
+  </body>
+</html>

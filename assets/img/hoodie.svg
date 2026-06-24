@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Hoodie">
+  <rect width="640" height="480" fill="#f1f4f6"/>
+  <path d="M228 178c8-76 176-76 184 0l62 60-48 50-30-30v120H244V258l-30 30-48-50z" fill="#2e7350"/>
+  <path d="M266 178c16-42 92-42 108 0" fill="none" stroke="#f8faf9" stroke-width="16" stroke-linecap="round"/>
+  <rect x="276" y="300" width="88" height="44" rx="12" fill="#174f78"/>
+  <path d="M292 222h56" stroke="#e0b45f" stroke-width="10" stroke-linecap="round"/>
+</svg>
