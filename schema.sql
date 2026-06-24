@@ -214,9 +214,9 @@ INSERT INTO listings (
 (2, (SELECT id FROM categories WHERE name = 'Baby clothes'), 'seed-baby-clothes-bundle', 'Baby clothes bundle', 'Baby clothes', 'Small bundle of baby clothing items in good condition.', '6-12 months', 110.00, 'Good', 'Mamelodi', '081 222 9012', 'Discuss with seller', 'approved', 1, CURRENT_TIMESTAMP);
 
 INSERT INTO listing_images (listing_id, image_path, alt_text, is_primary, sort_order) VALUES
-((SELECT id FROM listings WHERE seed_key = 'seed-black-cotton-tshirt'), 'assets/img/blacktshirt.jpg', 'Black cotton t-shirt', 1, 1),
-((SELECT id FROM listings WHERE seed_key = 'seed-blue-straight-jeans'), 'assets/img/bluejeans.jpg', 'Blue straight jeans', 1, 1),
-((SELECT id FROM listings WHERE seed_key = 'seed-white-casual-sneakers'), 'assets/img/whitesneakers.jpg', 'White casual sneakers', 1, 1),
+((SELECT id FROM listings WHERE seed_key = 'seed-black-cotton-tshirt'), 'assets/img/tshirt.svg', 'Black cotton t-shirt', 1, 1),
+((SELECT id FROM listings WHERE seed_key = 'seed-blue-straight-jeans'), 'assets/img/jeans.svg', 'Blue straight jeans', 1, 1),
+((SELECT id FROM listings WHERE seed_key = 'seed-white-casual-sneakers'), 'assets/img/sneakers.svg', 'White casual sneakers', 1, 1),
 ((SELECT id FROM listings WHERE seed_key = 'seed-forest-green-hoodie'), 'assets/img/hoodie.png', 'Forest green hoodie', 1, 1),
 ((SELECT id FROM listings WHERE seed_key = 'seed-maroon-casual-dress'), 'assets/img/maroondress.png', 'Maroon casual dress', 1, 1),
 ((SELECT id FROM listings WHERE seed_key = 'seed-navy-bomber-jacket'), 'assets/img/navybomber.png', 'Navy bomber jacket', 1, 1);

@@ -168,9 +168,9 @@ function update_stored_demo_user(int $userId, array $updates): bool
 function demo_listings(): array
 {
     return [
-        ['id' => 1, 'user_id' => 2, 'name' => 'Black cotton t-shirt', 'category' => 'T-Shirts', 'size' => 'Medium', 'price' => 65, 'item_condition' => 'Good', 'location' => 'Tembisa', 'contact' => '071 234 1000', 'collection_method' => 'Cash on collection', 'status' => 'approved', 'image_path' => 'assets/img/blacktshirt.jpg', 'alt_text' => 'Black cotton t-shirt'],
-        ['id' => 2, 'user_id' => 2, 'name' => 'Blue straight jeans', 'category' => 'Jeans', 'size' => '32', 'price' => 120, 'item_condition' => 'Good', 'location' => 'Rabie Ridge', 'contact' => '078 415 1111', 'collection_method' => 'Meet-up point', 'status' => 'approved', 'image_path' => 'assets/img/bluejeans.jpg', 'alt_text' => 'Blue straight jeans'],
-        ['id' => 3, 'user_id' => 2, 'name' => 'White casual sneakers', 'category' => 'Sneakers', 'size' => 'Size 7', 'price' => 180, 'item_condition' => 'Used', 'location' => 'Midrand', 'contact' => '072 444 8181', 'collection_method' => 'Discuss with seller', 'status' => 'approved', 'image_path' => 'assets/img/whitesneakers.jpg', 'alt_text' => 'White casual sneakers'],
+        ['id' => 1, 'user_id' => 2, 'name' => 'Black cotton t-shirt', 'category' => 'T-Shirts', 'size' => 'Medium', 'price' => 65, 'item_condition' => 'Good', 'location' => 'Tembisa', 'contact' => '071 234 1000', 'collection_method' => 'Cash on collection', 'status' => 'approved', 'image_path' => 'assets/img/tshirt.svg', 'alt_text' => 'Black cotton t-shirt'],
+        ['id' => 2, 'user_id' => 2, 'name' => 'Blue straight jeans', 'category' => 'Jeans', 'size' => '32', 'price' => 120, 'item_condition' => 'Good', 'location' => 'Rabie Ridge', 'contact' => '078 415 1111', 'collection_method' => 'Meet-up point', 'status' => 'approved', 'image_path' => 'assets/img/jeans.svg', 'alt_text' => 'Blue straight jeans'],
+        ['id' => 3, 'user_id' => 2, 'name' => 'White casual sneakers', 'category' => 'Sneakers', 'size' => 'Size 7', 'price' => 180, 'item_condition' => 'Used', 'location' => 'Midrand', 'contact' => '072 444 8181', 'collection_method' => 'Discuss with seller', 'status' => 'approved', 'image_path' => 'assets/img/sneakers.svg', 'alt_text' => 'White casual sneakers'],
         ['id' => 4, 'user_id' => 2, 'name' => 'Forest green hoodie', 'category' => 'Hoodies', 'size' => 'Large', 'price' => 150, 'item_condition' => 'Good', 'location' => 'Soweto', 'contact' => '063 987 6543', 'collection_method' => 'Cash on collection', 'status' => 'approved', 'image_path' => 'assets/img/hoodie.png', 'alt_text' => 'Forest green hoodie'],
         ['id' => 5, 'user_id' => 2, 'name' => 'Maroon casual dress', 'category' => 'Dresses', 'size' => 'Medium', 'price' => 190, 'item_condition' => 'Like new', 'location' => 'Randburg', 'contact' => '082 321 4321', 'collection_method' => 'Local delivery', 'status' => 'approved', 'image_path' => 'assets/img/maroondress.png', 'alt_text' => 'Maroon casual dress'],
         ['id' => 6, 'user_id' => 2, 'name' => 'Navy bomber jacket', 'category' => 'Jackets', 'size' => 'Large', 'price' => 250, 'item_condition' => 'Good', 'location' => 'Centurion', 'contact' => '083 654 7890', 'collection_method' => 'Meet-up point', 'status' => 'approved', 'image_path' => 'assets/img/navybomber.png', 'alt_text' => 'Navy bomber jacket'],
@@ -247,30 +247,30 @@ function category_placeholder_image(string $category): string
 {
     $key = strtolower(trim($category));
     $map = [
-        't-shirts' => 'assets/img/blacktshirt.jpg',
-        'tshirts' => 'assets/img/blacktshirt.jpg',
-        'casual wear' => 'assets/img/blacktshirt.jpg',
-        'jeans' => 'assets/img/bluejeans.jpg',
-        'sneakers' => 'assets/img/whitesneakers.jpg',
-        'shoes' => 'assets/img/whitesneakers.jpg',
+        't-shirts' => 'assets/img/tshirt.svg',
+        'tshirts' => 'assets/img/tshirt.svg',
+        'casual wear' => 'assets/img/tshirt.svg',
+        'jeans' => 'assets/img/jeans.svg',
+        'sneakers' => 'assets/img/sneakers.svg',
+        'shoes' => 'assets/img/sneakers.svg',
         'dresses' => 'assets/img/maroondress.png',
         'hoodies' => 'assets/img/hoodie.png',
         'jackets' => 'assets/img/navybomber.png',
-        'school uniforms' => 'assets/img/whiteschool shirt.jpg',
+        'school uniforms' => 'assets/img/tshirt.svg',
         'workwear' => 'assets/img/navybomber.png',
         'baby clothes' => 'assets/img/babybundle.png',
     ];
 
-    return $map[$key] ?? 'assets/img/blacktshirt.jpg';
+    return $map[$key] ?? 'assets/img/tshirt.svg';
 }
 
 function seeded_listing_photo(array $item): ?string
 {
     $seedKey = strtolower(trim((string)($item['seed_key'] ?? '')));
     $seedImages = [
-        'seed-black-cotton-tshirt' => 'assets/img/blacktshirt.jpg',
-        'seed-blue-straight-jeans' => 'assets/img/bluejeans.jpg',
-        'seed-white-casual-sneakers' => 'assets/img/whitesneakers.jpg',
+        'seed-black-cotton-tshirt' => 'assets/img/tshirt.svg',
+        'seed-blue-straight-jeans' => 'assets/img/jeans.svg',
+        'seed-white-casual-sneakers' => 'assets/img/sneakers.svg',
         'seed-forest-green-hoodie' => 'assets/img/hoodie.png',
         'seed-maroon-casual-dress' => 'assets/img/maroondress.png',
         'seed-navy-bomber-jacket' => 'assets/img/navybomber.png',
@@ -282,9 +282,9 @@ function seeded_listing_photo(array $item): ?string
 
     $name = strtolower(trim((string)($item['name'] ?? '')));
     $nameImages = [
-        'black cotton t-shirt' => 'assets/img/blacktshirt.jpg',
-        'blue straight jeans' => 'assets/img/bluejeans.jpg',
-        'white casual sneakers' => 'assets/img/whitesneakers.jpg',
+        'black cotton t-shirt' => 'assets/img/tshirt.svg',
+        'blue straight jeans' => 'assets/img/jeans.svg',
+        'white casual sneakers' => 'assets/img/sneakers.svg',
         'forest green hoodie' => 'assets/img/hoodie.png',
         'maroon casual dress' => 'assets/img/maroondress.png',
         'navy bomber jacket' => 'assets/img/navybomber.png',
